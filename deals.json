@@ -1,101 +1,5 @@
 [
   {
-    "asin": "B0HDZSLHL1",
-    "title": "Emocionados",
-    "print_price": null,
-    "print_original_price": null,
-    "print_discount_percent": null,
-    "print_affiliate_url": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0HDZSLHL1.jpg",
-    "ebook_asin": "B0HDZSLHL1",
-    "ebook_price": "R$ 9,99",
-    "ebook_original_price": "R$ 39,90",
-    "ebook_discount_percent": "74%",
-    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0HDZSLHL1?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": true,
-    "scraped_at": "2026-12-12T04:42:07.813056+00:00"
-  },
-  {
-    "asin": "658495675X",
-    "title": "Crime e Castigo - Edição de Luxo Almofadada",
-    "print_price": "R$ 40,55",
-    "print_original_price": "R$ 129,90",
-    "print_discount_percent": "68%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/658495675X?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/658495675X.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-12T04:42:07.813113+00:00"
-  },
-  {
-    "asin": "6555111100",
-    "title": "A psicologia financeira: lições atemporais sobre fortuna, ga...",
-    "print_price": "R$ 19,57",
-    "print_original_price": "R$ 59,90",
-    "print_discount_percent": "67%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/6555111100?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6555111100.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-12T04:42:07.813141+00:00"
-  },
-  {
-    "asin": "8506086922",
-    "title": "Flicts: edição comemorativa de 50 anos",
-    "print_price": "R$ 24,54",
-    "print_original_price": "R$ 69,00",
-    "print_discount_percent": "64%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/8506086922?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/8506086922.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-12T04:42:07.813164+00:00"
-  },
-  {
-    "asin": "B0FP6M32RG",
-    "title": "A morte de Ivan Ilitch",
-    "print_price": null,
-    "print_original_price": null,
-    "print_discount_percent": null,
-    "print_affiliate_url": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0FP6M32RG.jpg",
-    "ebook_asin": "B0FP6M32RG",
-    "ebook_price": "R$ 17,20",
-    "ebook_original_price": "R$ 43,00",
-    "ebook_discount_percent": "60%",
-    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0FP6M32RG?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": true,
-    "scraped_at": "2026-12-12T04:42:07.813188+00:00"
-  },
-  {
-    "asin": "B0G6FS95NY",
-    "title": "SAROS™ Edição Standard - PlayStation 5",
-    "print_price": null,
-    "print_original_price": null,
-    "print_discount_percent": null,
-    "print_affiliate_url": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0G6FS95NY.jpg",
-    "ebook_asin": "B0G6FS95NY",
-    "ebook_price": "R$ 159,90",
-    "ebook_original_price": "R$ 399,90",
-    "ebook_discount_percent": "60%",
-    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0G6FS95NY?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": true,
-    "scraped_at": "2026-12-12T04:42:07.813208+00:00"
-  },
-  {
     "asin": "B0BHTW39ZN",
     "title": "A vida e as mortes de Severino Olho de Dendê",
     "print_price": null,
@@ -652,7 +556,7 @@
     "ebook_original_price": "R$ 139,90",
     "ebook_discount_percent": "96%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0DFQJ4CXQ?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.812886+00:00"
   },
   {
@@ -668,7 +572,7 @@
     "ebook_original_price": "R$ 79,90",
     "ebook_discount_percent": "93%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0D46F41TY?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.812963+00:00"
   },
   {
@@ -684,7 +588,7 @@
     "ebook_original_price": "R$ 69,90",
     "ebook_discount_percent": "92%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0DKYBYX75?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.812991+00:00"
   },
   {
@@ -700,7 +604,7 @@
     "ebook_original_price": "R$ 59,90",
     "ebook_discount_percent": "91%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CBCT3BS2?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813013+00:00"
   },
   {
@@ -716,7 +620,7 @@
     "ebook_original_price": "R$ 134,90",
     "ebook_discount_percent": "81%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B01K8D84TW?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813045+00:00"
   },
   {
@@ -732,7 +636,7 @@
     "ebook_original_price": "R$ 18,76",
     "ebook_discount_percent": "78%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CW1HS1TK?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813067+00:00"
   },
   {
@@ -748,7 +652,7 @@
     "ebook_original_price": "R$ 44,90",
     "ebook_discount_percent": "71%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CRVYFLQR?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813087+00:00"
   },
   {
@@ -764,7 +668,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813107+00:00"
   },
   {
@@ -780,7 +684,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813124+00:00"
   },
   {
@@ -796,7 +700,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813142+00:00"
   },
   {
@@ -812,7 +716,7 @@
     "ebook_original_price": "R$ 9,95",
     "ebook_discount_percent": "68%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B00D7JFWMW?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813160+00:00"
   },
   {
@@ -828,7 +732,7 @@
     "ebook_original_price": "R$ 49,90",
     "ebook_discount_percent": "64%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B00LFTCMF6?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813179+00:00"
   },
   {
@@ -844,7 +748,7 @@
     "ebook_original_price": "R$ 94,90",
     "ebook_discount_percent": "64%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0BSR8V2YT?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813196+00:00"
   },
   {
@@ -860,7 +764,7 @@
     "ebook_original_price": "R$ 32,90",
     "ebook_discount_percent": "64%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0D2YHZ2FL?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813212+00:00"
   },
   {
@@ -876,7 +780,7 @@
     "ebook_original_price": "R$ 49,90",
     "ebook_discount_percent": "64%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0858CQVVM?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813229+00:00"
   },
   {
@@ -892,7 +796,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813245+00:00"
   },
   {
@@ -908,7 +812,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813263+00:00"
   },
   {
@@ -924,7 +828,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813278+00:00"
   },
   {
@@ -940,7 +844,7 @@
     "ebook_original_price": "R$ 42,90",
     "ebook_discount_percent": "62%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0HCCXQMDT?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813295+00:00"
   },
   {
@@ -956,7 +860,7 @@
     "ebook_original_price": "R$ 109,90",
     "ebook_discount_percent": "62%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0B8B915JD?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813311+00:00"
   },
   {
@@ -972,7 +876,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813326+00:00"
   },
   {
@@ -988,7 +892,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813343+00:00"
   },
   {
@@ -1004,7 +908,7 @@
     "ebook_original_price": "R$ 34,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B09HR2NXV3?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813371+00:00"
   },
   {
@@ -1020,7 +924,7 @@
     "ebook_original_price": "R$ 44,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B01NAN1BV6?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813388+00:00"
   },
   {
@@ -1036,7 +940,7 @@
     "ebook_original_price": "R$ 42,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07817MSNG?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813404+00:00"
   },
   {
@@ -1052,7 +956,7 @@
     "ebook_original_price": "R$ 49,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B09CSTWNF5?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813420+00:00"
   },
   {
@@ -1068,7 +972,375 @@
     "ebook_original_price": "R$ 49,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B00XK5KGU6?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-15T09:02:56.813435+00:00"
+  },
+  {
+    "asin": "B0DX2KGXFW",
+    "title": "M, os últimos dias da europa (Trilogia M, o Filho do Século ...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0DX2KGXFW.jpg",
+    "ebook_asin": "B0DX2KGXFW",
+    "ebook_price": "R$ 4,99",
+    "ebook_original_price": "R$ 99,90",
+    "ebook_discount_percent": "95%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0DX2KGXFW?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878691+00:00"
+  },
+  {
+    "asin": "B0C74QGQXD",
+    "title": "Oppenheimer (O livro que deu origem ao filme de Christopher ...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0C74QGQXD.jpg",
+    "ebook_asin": "B0C74QGQXD",
+    "ebook_price": "R$ 4,99",
+    "ebook_original_price": "R$ 99,90",
+    "ebook_discount_percent": "95%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0C74QGQXD?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878774+00:00"
+  },
+  {
+    "asin": "B0CPQ2LPNY",
+    "title": "Longe do ninho: Vencedor Jabuti 2025 - Uma investigação do i...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0CPQ2LPNY.jpg",
+    "ebook_asin": "B0CPQ2LPNY",
+    "ebook_price": "R$ 4,99",
+    "ebook_original_price": "R$ 89,90",
+    "ebook_discount_percent": "94%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CPQ2LPNY?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878798+00:00"
+  },
+  {
+    "asin": "B0FV8XJN8M",
+    "title": "Antissemitismo estrutural",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0FV8XJN8M.jpg",
+    "ebook_asin": "B0FV8XJN8M",
+    "ebook_price": "R$ 4,99",
+    "ebook_original_price": "R$ 69,90",
+    "ebook_discount_percent": "92%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0FV8XJN8M?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878815+00:00"
+  },
+  {
+    "asin": "B0D1VWD16F",
+    "title": "Os maridos",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0D1VWD16F.jpg",
+    "ebook_asin": "B0D1VWD16F",
+    "ebook_price": "R$ 4,99",
+    "ebook_original_price": "R$ 69,90",
+    "ebook_discount_percent": "92%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0D1VWD16F?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878832+00:00"
+  },
+  {
+    "asin": "B09476G2DN",
+    "title": "Amazon sem limites: Jeff Bezos e a invenção de um império gl...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B09476G2DN.jpg",
+    "ebook_asin": "B09476G2DN",
+    "ebook_price": "R$ 4,11",
+    "ebook_original_price": "R$ 46,90",
+    "ebook_discount_percent": "91%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B09476G2DN?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878848+00:00"
+  },
+  {
+    "asin": "B086Q17HF4",
+    "title": "Mitologia dos orixás",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B086Q17HF4.jpg",
+    "ebook_asin": "B086Q17HF4",
+    "ebook_price": "R$ 22,45",
+    "ebook_original_price": "R$ 134,90",
+    "ebook_discount_percent": "83%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B086Q17HF4?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878863+00:00"
+  },
+  {
+    "asin": "B0HDSLRW7K",
+    "title": "As vantagens de não pertencer: Como os outsiders se destacam...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0HDSLRW7K.jpg",
+    "ebook_asin": "B0HDSLRW7K",
+    "ebook_price": "R$ 7,35",
+    "ebook_original_price": "R$ 41,99",
+    "ebook_discount_percent": "82%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0HDSLRW7K?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878883+00:00"
+  },
+  {
+    "asin": "B083V5G644",
+    "title": "O livro que você gostaria que seus pais tivessem lido: (e se...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B083V5G644.jpg",
+    "ebook_asin": "B083V5G644",
+    "ebook_price": "R$ 17,45",
+    "ebook_original_price": "R$ 79,90",
+    "ebook_discount_percent": "78%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B083V5G644?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878913+00:00"
+  },
+  {
+    "asin": "B0FCJF51VW",
+    "title": "A convidada",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0FCJF51VW.jpg",
+    "ebook_asin": "B0FCJF51VW",
+    "ebook_price": "R$ 10,90",
+    "ebook_original_price": "R$ 46,90",
+    "ebook_discount_percent": "76%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0FCJF51VW?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878930+00:00"
+  },
+  {
+    "asin": "6583195003",
+    "title": "Biblioteca Devocional com Grandes Pregadores - Box com 3 Liv...",
+    "print_price": "R$ 31,14",
+    "print_original_price": "R$ 119,70",
+    "print_discount_percent": "73%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6583195003?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6583195003.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878947+00:00"
+  },
+  {
+    "asin": "6584956199",
+    "title": "O Príncipe - Edição de Luxo Almofadada",
+    "print_price": "R$ 18,48",
+    "print_original_price": "R$ 59,90",
+    "print_discount_percent": "69%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6584956199?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6584956199.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878964+00:00"
+  },
+  {
+    "asin": "6584956229",
+    "title": "Orgulho e Preconceito - Edição de Luxo Almofadada",
+    "print_price": "R$ 27,30",
+    "print_original_price": "R$ 89,90",
+    "print_discount_percent": "69%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6584956229?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6584956229.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878980+00:00"
+  },
+  {
+    "asin": "6555478667",
+    "title": "Coleção Minhas Primeiras 101 Palavras - Box com 3 Livrinhos",
+    "print_price": "R$ 28,60",
+    "print_original_price": "R$ 89,70",
+    "print_discount_percent": "68%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6555478667?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6555478667.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.878996+00:00"
+  },
+  {
+    "asin": "6585168313",
+    "title": "Biblioteca Nietzsche - Box com 4 Livros",
+    "print_price": "R$ 40,71",
+    "print_original_price": "R$ 119,00",
+    "print_discount_percent": "65%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6585168313?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6585168313.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879012+00:00"
+  },
+  {
+    "asin": "6561262174",
+    "title": "Coleção Primeira Biblioteca Volume 02 - Box com 10 Livrinhos",
+    "print_price": "R$ 34,83",
+    "print_original_price": "R$ 99,90",
+    "print_discount_percent": "65%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6561262174?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6561262174.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879026+00:00"
+  },
+  {
+    "asin": "6584956407",
+    "title": "Dom Casmurro - Edição de Luxo Almofadada",
+    "print_price": "R$ 27,41",
+    "print_original_price": "R$ 69,90",
+    "print_discount_percent": "60%",
+    "print_affiliate_url": "https://www.amazon.com.br/dp/6584956407?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6584956407.jpg",
+    "ebook_asin": null,
+    "ebook_price": null,
+    "ebook_original_price": null,
+    "ebook_discount_percent": null,
+    "ebook_affiliate_url": null,
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879042+00:00"
+  },
+  {
+    "asin": "B07STT5WQG",
+    "title": "O mito de Sísifo",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B07STT5WQG.jpg",
+    "ebook_asin": "B07STT5WQG",
+    "ebook_price": "R$ 14,90",
+    "ebook_original_price": "R$ 37,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07STT5WQG?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879057+00:00"
+  },
+  {
+    "asin": "B0H34RPRHH",
+    "title": "Estranhos: Vestígios de um casamento",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0H34RPRHH.jpg",
+    "ebook_asin": "B0H34RPRHH",
+    "ebook_price": "R$ 15,96",
+    "ebook_original_price": "R$ 39,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0H34RPRHH?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879071+00:00"
+  },
+  {
+    "asin": "B08JSBYPQL",
+    "title": "Como se tornar sobrenatural: Pessoas comuns realizando o ext...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B08JSBYPQL.jpg",
+    "ebook_asin": "B08JSBYPQL",
+    "ebook_price": "R$ 13,96",
+    "ebook_original_price": "R$ 34,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B08JSBYPQL?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879087+00:00"
+  },
+  {
+    "asin": "B0BCT6YZBS",
+    "title": "Um defeito de cor – Edição especial",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0BCT6YZBS.jpg",
+    "ebook_asin": "B0BCT6YZBS",
+    "ebook_price": "R$ 23,96",
+    "ebook_original_price": "R$ 59,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0BCT6YZBS?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879101+00:00"
+  },
+  {
+    "asin": "B0GNCK6WQF",
+    "title": "Reprograme-se",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0GNCK6WQF.jpg",
+    "ebook_asin": "B0GNCK6WQF",
+    "ebook_price": "R$ 15,96",
+    "ebook_original_price": "R$ 39,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0GNCK6WQF?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879116+00:00"
+  },
+  {
+    "asin": "B07MC55V2G",
+    "title": "Quebrando o hábito de ser você mesmo: Como desconstruir a su...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B07MC55V2G.jpg",
+    "ebook_asin": "B07MC55V2G",
+    "ebook_price": "R$ 13,96",
+    "ebook_original_price": "R$ 34,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07MC55V2G?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-16T05:21:31.879132+00:00"
   }
 ]
