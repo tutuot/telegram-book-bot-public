@@ -1532,7 +1532,7 @@
     "ebook_original_price": "R$ 119,90",
     "ebook_discount_percent": "95%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B00GN9XFZE?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555412+00:00"
   },
   {
@@ -1548,7 +1548,7 @@
     "ebook_original_price": "R$ 79,90",
     "ebook_discount_percent": "93%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CWHJPBFX?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555480+00:00"
   },
   {
@@ -1564,7 +1564,7 @@
     "ebook_original_price": "R$ 79,90",
     "ebook_discount_percent": "93%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B09N3ZR1F8?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555527+00:00"
   },
   {
@@ -1580,7 +1580,7 @@
     "ebook_original_price": "R$ 74,90",
     "ebook_discount_percent": "93%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B00I12E57S?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555565+00:00"
   },
   {
@@ -1596,7 +1596,7 @@
     "ebook_original_price": "R$ 54,90",
     "ebook_discount_percent": "90%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B00HVKIGG2?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555598+00:00"
   },
   {
@@ -1612,7 +1612,7 @@
     "ebook_original_price": "R$ 79,90",
     "ebook_discount_percent": "78%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B08BW9D4SP?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555645+00:00"
   },
   {
@@ -1628,7 +1628,7 @@
     "ebook_original_price": "R$ 59,90",
     "ebook_discount_percent": "75%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B09SGKDK16?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555677+00:00"
   },
   {
@@ -1644,7 +1644,7 @@
     "ebook_original_price": "R$ 34,90",
     "ebook_discount_percent": "67%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0BTTNDX1R?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555719+00:00"
   },
   {
@@ -1660,7 +1660,7 @@
     "ebook_original_price": "R$ 44,90",
     "ebook_discount_percent": "67%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B01DANXESS?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555755+00:00"
   },
   {
@@ -1676,7 +1676,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555784+00:00"
   },
   {
@@ -1692,7 +1692,7 @@
     "ebook_original_price": "R$ 37,90",
     "ebook_discount_percent": "65%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B071JG2BV4?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555816+00:00"
   },
   {
@@ -1708,7 +1708,7 @@
     "ebook_original_price": "R$ 34,90",
     "ebook_discount_percent": "64%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CGRYD6P8?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555845+00:00"
   },
   {
@@ -1724,7 +1724,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555872+00:00"
   },
   {
@@ -1740,7 +1740,7 @@
     "ebook_original_price": "R$ 34,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0D55194BP?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555908+00:00"
   },
   {
@@ -1756,7 +1756,7 @@
     "ebook_original_price": "R$ 39,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B08ZHKV5Z1?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555942+00:00"
   },
   {
@@ -1772,7 +1772,7 @@
     "ebook_original_price": "R$ 39,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0DK63P4CB?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.555972+00:00"
   },
   {
@@ -1788,7 +1788,71 @@
     "ebook_original_price": "R$ 34,90",
     "ebook_discount_percent": "60%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0DCQTFBK6?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-18T17:01:40.556001+00:00"
+  },
+  {
+    "asin": "B07TV8VJZM",
+    "title": "Por que as pessoas não fazem o que o que deveriam fazer?",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B07TV8VJZM.jpg",
+    "ebook_asin": "B07TV8VJZM",
+    "ebook_price": "R$ 15,72",
+    "ebook_original_price": "R$ 69,90",
+    "ebook_discount_percent": "77%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07TV8VJZM?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-19T02:56:16.769832+00:00"
+  },
+  {
+    "asin": "B0BZSTHLMV",
+    "title": "A mandíbula de Caim (Edição bilíngue)",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0BZSTHLMV.jpg",
+    "ebook_asin": "B0BZSTHLMV",
+    "ebook_price": "R$ 4,49",
+    "ebook_original_price": "R$ 15,96",
+    "ebook_discount_percent": "71%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0BZSTHLMV?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-19T02:56:16.769902+00:00"
+  },
+  {
+    "asin": "B083Y34MLZ",
+    "title": "O seu direito de ser rico: Aprenda como atrair o dinheiro pa...",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B083Y34MLZ.jpg",
+    "ebook_asin": "B083Y34MLZ",
+    "ebook_price": "R$ 11,87",
+    "ebook_original_price": "R$ 33,90",
+    "ebook_discount_percent": "64%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B083Y34MLZ?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-19T02:56:16.769933+00:00"
+  },
+  {
+    "asin": "B0CD8C93B7",
+    "title": "Sr. Daniels",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0CD8C93B7.jpg",
+    "ebook_asin": "B0CD8C93B7",
+    "ebook_price": "R$ 15,96",
+    "ebook_original_price": "R$ 39,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0CD8C93B7?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-19T02:56:16.769957+00:00"
   }
 ]
