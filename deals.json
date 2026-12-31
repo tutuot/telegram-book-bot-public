@@ -1,117 +1,5 @@
 [
   {
-    "asin": "B0D73RJF2D",
-    "title": "A álgebra da riqueza: Uma fórmula simples para o sucesso",
-    "print_price": null,
-    "print_original_price": null,
-    "print_discount_percent": null,
-    "print_affiliate_url": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0D73RJF2D.jpg",
-    "ebook_asin": "B0D73RJF2D",
-    "ebook_price": "R$ 3,75",
-    "ebook_original_price": "R$ 18,76",
-    "ebook_discount_percent": "80%",
-    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0D73RJF2D?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463435+00:00"
-  },
-  {
-    "asin": "6584956598",
-    "title": "O Livro dos 5 Anéis - Edição de Luxo Almofadada",
-    "print_price": "R$ 21,48",
-    "print_original_price": "R$ 59,90",
-    "print_discount_percent": "64%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/6584956598?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6584956598.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463506+00:00"
-  },
-  {
-    "asin": "B07VN7DVM1",
-    "title": "Escravidão – Volume 1: Do primeiro leilão de cativos em Port...",
-    "print_price": null,
-    "print_original_price": null,
-    "print_discount_percent": null,
-    "print_affiliate_url": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B07VN7DVM1.jpg",
-    "ebook_asin": "B07VN7DVM1",
-    "ebook_price": "R$ 19,22",
-    "ebook_original_price": "R$ 54,90",
-    "ebook_discount_percent": "64%",
-    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07VN7DVM1?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463553+00:00"
-  },
-  {
-    "asin": "6584956717",
-    "title": "A Metamorfose - Edição de Luxo",
-    "print_price": "R$ 22,37",
-    "print_original_price": "R$ 59,90",
-    "print_discount_percent": "62%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/6584956717?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6584956717.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463593+00:00"
-  },
-  {
-    "asin": "6555522062",
-    "title": "Hamlet",
-    "print_price": "R$ 7,68",
-    "print_original_price": "R$ 19,90",
-    "print_discount_percent": "61%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/6555522062?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6555522062.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463625+00:00"
-  },
-  {
-    "asin": "6560952142",
-    "title": "Biblioteca Desenvolvimento Pessoal: O Poder da Mente - Box c...",
-    "print_price": "R$ 34,99",
-    "print_original_price": "R$ 89,70",
-    "print_discount_percent": "60%",
-    "print_affiliate_url": "https://www.amazon.com.br/dp/6560952142?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/6560952142.jpg",
-    "ebook_asin": null,
-    "ebook_price": null,
-    "ebook_original_price": null,
-    "ebook_discount_percent": null,
-    "ebook_affiliate_url": null,
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463654+00:00"
-  },
-  {
-    "asin": "B07STT6349",
-    "title": "O estrangeiro",
-    "print_price": null,
-    "print_original_price": null,
-    "print_discount_percent": null,
-    "print_affiliate_url": null,
-    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B07STT6349.jpg",
-    "ebook_asin": "B07STT6349",
-    "ebook_price": "R$ 13,96",
-    "ebook_original_price": "R$ 34,90",
-    "ebook_discount_percent": "60%",
-    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07STT6349?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": true,
-    "scraped_at": "2026-12-27T17:36:24.463681+00:00"
-  },
-  {
     "asin": "B0BFSVRCNH",
     "title": "Fábulas cabulosas e outras histórias subversivas",
     "print_price": null,
@@ -876,7 +764,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.032814+00:00"
   },
   {
@@ -892,7 +780,7 @@
     "ebook_original_price": "R$ 40,00",
     "ebook_discount_percent": "67%",
     "ebook_affiliate_url": "https://www.amazon.com.br/dp/B07Z5CS8BG?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.032900+00:00"
   },
   {
@@ -908,7 +796,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.032945+00:00"
   },
   {
@@ -924,7 +812,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.032971+00:00"
   },
   {
@@ -940,7 +828,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.032991+00:00"
   },
   {
@@ -956,7 +844,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.033009+00:00"
   },
   {
@@ -972,7 +860,7 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.033026+00:00"
   },
   {
@@ -988,7 +876,39 @@
     "ebook_original_price": null,
     "ebook_discount_percent": null,
     "ebook_affiliate_url": null,
-    "posted": false,
+    "posted": true,
     "scraped_at": "2026-12-31T04:07:25.033046+00:00"
+  },
+  {
+    "asin": "B0968Y258F",
+    "title": "Uma vida pequena",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B0968Y258F.jpg",
+    "ebook_asin": "B0968Y258F",
+    "ebook_price": "R$ 19,90",
+    "ebook_original_price": "R$ 49,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B0968Y258F?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-31T19:12:05.799727+00:00"
+  },
+  {
+    "asin": "B08J8FQRP3",
+    "title": "O cavaleiro preso na armadura",
+    "print_price": null,
+    "print_original_price": null,
+    "print_discount_percent": null,
+    "print_affiliate_url": null,
+    "image_url": "https://images-na.ssl-images-amazon.com/images/P/B08J8FQRP3.jpg",
+    "ebook_asin": "B08J8FQRP3",
+    "ebook_price": "R$ 11,16",
+    "ebook_original_price": "R$ 27,90",
+    "ebook_discount_percent": "60%",
+    "ebook_affiliate_url": "https://www.amazon.com.br/dp/B08J8FQRP3?tag=oqueler09-20&linkCode=as2&camp=1789&creative=9325",
+    "posted": false,
+    "scraped_at": "2026-12-31T19:12:05.799835+00:00"
   }
 ]
